@@ -1,0 +1,54 @@
+Here is a list of all LaTeX packages needed to compile the pdf.
+
+```
+    algorithm.sty
+  algorithmic.sty
+       amsbsy.sty
+     amsfonts.sty
+       amsgen.sty
+      amsmath.sty
+       amsopn.sty
+      amssymb.sty
+      amstext.sty
+      article.cls
+        babel.sty
+epstopdf-base.sty
+     etexcmds.sty
+     everyshi.sty
+        float.sty
+      fontenc.sty
+       framed.sty
+     fullpage.sty
+     graphics.sty
+     graphicx.sty
+       grfext.sty
+     ifluatex.sty
+        ifpdf.sty
+       ifthen.sty
+        index.sty
+    infwarerr.sty
+     inputenc.sty
+       keyval.sty
+ kvdefinekeys.sty
+    kvoptions.sty
+    kvsetkeys.sty
+      lmodern.sty
+      ltxcmds.sty
+     multicol.sty
+     ntheorem.sty
+   pdftexcmds.sty
+          pgf.sty
+      pgfcore.sty
+       pgffor.sty
+      pgfkeys.sty
+      pgfmath.sty
+       pgfrcs.sty
+       pgfsys.sty
+    subfigure.sty
+     textcomp.sty
+         tikz.sty
+         trig.sty
+         ulem.sty
+      wasysym.sty
+       xcolor.sty
+```
